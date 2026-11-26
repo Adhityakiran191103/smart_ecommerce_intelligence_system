@@ -1,74 +1,127 @@
 # Smart E-commerce Intelligence System
 
-An end-to-end retail analytics project built progressively while learning Python, Pandas, data analysis, customer analytics, machine learning concepts, and business storytelling.
+An end-to-end retail analytics project developed over 27 days, transforming real-world e-commerce transaction data into actionable business insights through Python, Pandas, customer analytics, data visualization, and an interactive Streamlit dashboard.
 
-The goal is to transform raw e-commerce transaction data into meaningful business insights that support better decision-making.
+The project demonstrates a complete analytical workflow, from Python fundamentals and data preparation to customer segmentation, churn analysis, and business intelligence.
 
 ---
 
-## Project Goal
+## Project Overview
 
-Build a complete E-commerce Intelligence System capable of:
+The Smart E-commerce Intelligence System analyses retail transaction data to understand sales performance, product trends, customer purchasing behaviour, and customer retention.
+
+### Key Features
 
 - Data cleaning and validation
-- Exploratory sales analysis
+- Exploratory Data Analysis (EDA)
+- Sales and revenue analysis
 - Product performance analysis
-- Customer behaviour analysis
+- Geographical revenue analysis
+- Customer purchasing behaviour
+- Customer lifetime spending analysis
 - RFM (Recency, Frequency, Monetary) analysis
 - Customer segmentation
-- Sales and revenue trends
-- Data visualization and dashboards
+- Inactivity-based churn classification
+- Revenue-at-risk analysis
+- Interactive Streamlit dashboard
 - Business insights and recommendations
-
-**Learning approach:** This repository contains the project structure and roadmap through Day 27. Each module is implemented progressively as the corresponding concepts are learned.
 
 ---
 
-## Current Progress
+## Project Highlights
 
-**Current milestone: Day 18 / 27**
+| Component | Implementation |
+|---|---|
+| Development duration | 27 days |
+| Programming language | Python |
+| Data analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn, Plotly |
+| Dashboard | Streamlit |
+| Customer analytics | RFM analysis |
+| Segmentation | Rule-based customer segments |
+| Churn analysis | Inactivity-based classification |
+| Version control | Git and GitHub |
 
-- [x] Days 1–17: Learning activities and foundational implementation.
-- [ ] Day 17: Integrate and validate RFM scoring and segmentation.
-- [x] Day 18: Customer Intelligence concepts and knowledge assessment.
-- [ ] Day 18: Complete practical customer analysis implementation.
-- [ ] Days 19–27: Continue analytics, visualization, dashboard development, and final documentation.
+---
 
-### Day 18 – Customer Intelligence & Behaviour Analysis
+## Project Development Journey
 
-**Status:** In Progress
+The project was developed progressively across seven phases.
 
-**Topics Covered:**
-- Customer Behaviour Analysis
-- Purchase Frequency Analysis
-- Total Customer Spending
+| Phase | Days | Focus |
+|---|---|---|
+| Phase 1 | 1–7 | Python fundamentals |
+| Phase 2 | 8–14 | Pandas and data handling |
+| Phase 3 | 15–17 | Retail analytics and RFM fundamentals |
+| Phase 4 | 18–20 | Customer, sales and product intelligence |
+| Phase 5 | 21–23 | Geographical analysis and visualization |
+| Phase 6 | 24–25 | Customer behaviour and segmentation |
+| Phase 7 | 26–27 | Churn analysis and interactive dashboard |
+
+### Major Analytical Milestones
+
+**Customer Intelligence**
+
+- Customer-level revenue analysis
+- Purchase frequency analysis
 - Average Order Value (AOV)
-- High-Value Customer Identification
-- Customer Retention Strategies
+- Identification of high-value customers
 
-**Tools & Technologies:**
-- Python
-- Pandas
-- groupby()
-- sum()
-- count()
-- mean()
+**RFM Customer Segmentation**
 
-**Practical Learning Objectives:**
-- Analyse customer-level transactions.
-- Calculate total spending per customer.
-- Identify repeat and one-time customers.
-- Calculate average order value.
-- Identify high-value customers.
-- Generate actionable customer insights.
+- Recency: How recently a customer purchased
+- Frequency: How often a customer purchased
+- Monetary: How much a customer spent
+- Customer scoring and segment classification
 
-**Knowledge Assessment:**
-- Completed a 5-question Customer Intelligence quiz.
-- Score: 4/5 (80%).
+**Customer Churn Analysis**
 
-**Business Application:**
+- Classification based on customer inactivity
+- Identification of active, potential churn, high-risk and churned customers
+- Historical revenue associated with inactive customers
 
-Understand customer purchasing behaviour to improve customer retention, loyalty programmes, and targeted marketing strategies.
+**Interactive Dashboard**
+
+- Key business performance indicators
+- Monthly revenue trends
+- Geographical performance
+- Customer intelligence
+- RFM segmentation
+- Churn analysis
+- Business recommendations
+- Downloadable customer analysis
+
+---
+
+## Dashboard Preview
+
+The final application is built using Streamlit and Plotly.
+
+To launch the dashboard:
+
+```bash
+streamlit run app/day27_dashboard.py
+```
+
+Add dashboard screenshots to `reports/figures/` as you prepare the final presentation of the project.
+
+---
+
+## Visualizations
+
+The repository includes the following analytical visualizations:
+
+| Day | Visualization |
+|---|---|
+| 23 | Country-wise revenue |
+| 24 | Customer purchase frequency |
+| 24 | Top customers |
+| 25 | Customer segments |
+| 25 | Frequency vs. monetary analysis |
+| 26 | Customer churn classification |
+| 26 | Revenue at risk |
+
+All visualizations are available in `reports/figures/`.
 
 ---
 
@@ -78,37 +131,53 @@ This project uses the **Online Retail** transaction dataset.
 
 Expected local dataset location:
 
-`data/raw/Online Retail.xlsx`
+```text
+data/raw/Online Retail.xlsx
+```
 
-Typical dataset columns:
+Typical dataset columns include:
 
-| Column | Description |
+- InvoiceNo
+- StockCode
+- Description
+- Quantity
+- InvoiceDate
+- UnitPrice
+- CustomerID
+- Country
+
+**Data privacy:** The original dataset and customer-level exports should remain local and must not be committed publicly. The repository excludes private data files.
+
+---
+
+## Technology Stack
+
+| Category | Technologies |
 |---|---|
-| InvoiceNo | Transaction invoice number |
-| StockCode | Product identification code |
-| Description | Product description |
-| Quantity | Number of items purchased |
-| InvoiceDate | Transaction date |
-| UnitPrice | Price per item |
-| CustomerID | Customer identification |
-| Country | Customer's country |
-
-The scripts will validate actual column names rather than silently assuming the dataset structure.
-
-**Important:** Keep the original dataset locally. Do not upload it to GitHub unless its redistribution licence permits it.
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn, Plotly |
+| Dashboard | Streamlit |
+| Development | VS Code, Jupyter Notebook |
+| Data Processing | Excel, CSV |
+| Version Control | Git, GitHub |
+| Analytics | EDA, RFM, Customer Segmentation |
 
 ---
 
 ## Repository Structure
 
 ```text
-smart-ecommerce-intelligence-system/
+smart_ecommerce_intelligence_system/
 │
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
 ├── .gitignore
 ├── .env.example
+│
+├── app/
+│   └── day27_dashboard.py
 │
 ├── data/
 │   ├── raw/
@@ -118,26 +187,18 @@ smart-ecommerce-intelligence-system/
 ├── notebooks/
 │   └── README.md
 │
-├── src/
-│   └── ecommerce_intelligence/
-│       ├── __init__.py
-│       ├── config.py
-│       ├── data_loader.py
-│       ├── data_cleaning.py
-│       ├── sales_analysis.py
-│       ├── product_analysis.py
-│       ├── customer_analysis.py
-│       ├── rfm_analysis.py
-│       ├── segmentation.py
-│       └── visualizations.py
-│
 ├── scripts/
-│   ├── run_pipeline.py
-│   └── README.md
+│   ├── daily_analysis/
+│   │   └── Day 16–27 analysis scripts
+│   └── run_pipeline.py
 │
 ├── reports/
 │   ├── figures/
+│   │   └── Day 23–26 visualizations
 │   └── README.md
+│
+├── src/
+│   └── ecommerce_intelligence/
 │
 ├── tests/
 │   ├── README.md
@@ -150,157 +211,96 @@ smart-ecommerce-intelligence-system/
 
 ---
 
-## Technology Stack
+## Installation and Setup
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Analysis | Pandas, NumPy |
-| Data Visualization | Matplotlib, Seaborn |
-| Development | VS Code, Jupyter Notebook |
-| Version Control | Git, GitHub |
-| Data Processing | Excel, CSV |
-| Dashboard | Streamlit, Power BI |
-| Analytics | EDA, RFM, Customer Segmentation |
+### 1. Clone the repository
 
-Technologies will be introduced progressively throughout the project.
+```bash
+git clone https://github.com/Adhityakiran191103/smart_ecommerce_intelligence_system.git
+```
 
----
+### 2. Navigate into the project
 
-## Project Setup
+```bash
+cd smart_ecommerce_intelligence_system
+```
 
-### 1. Create and activate a virtual environment
+### 3. Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the environment
 
 Windows PowerShell:
 
 ```powershell
-py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-If PowerShell blocks activation, use Command Prompt:
-
-```bat
-.venv\Scripts\activate.bat
-```
-
-### 2. Install dependencies
+### 5. Install dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 3. Add the dataset
+### 6. Add the dataset
 
-Place your dataset inside:
+Place the Excel dataset in:
 
 ```text
 data/raw/Online Retail.xlsx
 ```
 
-The original dataset is intentionally excluded from Git using `.gitignore`.
-
-### 4. Run tests
+### 7. Run the dashboard
 
 ```bash
-python -m pytest
+streamlit run app/day27_dashboard.py
 ```
 
-### 5. Run the project pipeline
-
-```bash
-python scripts/run_pipeline.py
-```
-
-The pipeline entry point will be completed as the relevant project modules are developed.
+The dashboard's dataset path must be configured to match the local dataset location.
 
 ---
 
-## GitHub Workflow
+## Analytical Methodology and Limitations
 
-Use the following commands from the project root whenever you complete a learning milestone.
+- RFM scores are calculated using customer transaction history.
+- Customer segments are assigned using rule-based scoring and classification.
+- Churn categories are based on defined inactivity thresholds.
+- Revenue at risk represents historical revenue associated with inactive customers; it is not a guaranteed future revenue loss.
+- The project is an analytics and business intelligence implementation, not a validated predictive churn model.
 
-Check modified files:
-
-```bash
-git status
-```
-
-Review changes:
-
-```bash
-git diff
-```
-
-Stage changes:
-
-```bash
-git add .
-```
-
-Commit changes:
-
-```bash
-git commit -m "Day 18: Customer Intelligence and Behaviour Analysis"
-```
-
-Push changes:
-
-```bash
-git push origin main
-```
-
-Never commit passwords, API keys, private information, or the raw dataset.
+These distinctions help ensure that the analytical findings are interpreted correctly.
 
 ---
 
-## Project Roadmap
+## Learning Outcomes
 
-The project follows a structured 27-day learning and implementation plan.
+Through this 27-day project, I developed practical experience in:
 
-| Phase | Days | Focus |
-|---|---|---|
-| Phase 1 | 1–7 | Python Fundamentals |
-| Phase 2 | 8–14 | Pandas and Data Cleaning |
-| Phase 3 | 15–17 | Retail Analytics and RFM Fundamentals |
-| Phase 4 | 18–20 | Customer, Sales and Product Intelligence |
-| Phase 5 | 21–23 | Advanced Analysis and Visualization |
-| Phase 6 | 24–25 | Business Insights and Dashboard Development |
-| Phase 7 | 26–27 | Testing, Documentation and Final Project |
-
-For the detailed daily learning plan, see:
-
-[`docs/PROJECT_ROADMAP.md`](docs/PROJECT_ROADMAP.md)
-
----
-
-## Learning Objectives
-
-By the end of this project, the objective is to demonstrate the ability to:
-
-- Work with real-world retail datasets.
-- Clean and preprocess transactional data.
-- Perform exploratory data analysis.
-- Analyse customer purchasing behaviour.
-- Build RFM-based customer segments.
-- Identify sales and product performance patterns.
-- Create meaningful visualizations and dashboards.
-- Translate analytical findings into business recommendations.
-- Maintain a structured, documented GitHub project.
+- Python programming and problem-solving
+- Data manipulation using Pandas
+- Working with real-world retail datasets
+- Exploratory data analysis
+- Sales and product performance analysis
+- Customer purchasing behaviour
+- RFM scoring and segmentation
+- Customer churn analysis
+- Data visualization
+- Interactive dashboard development
+- Translating data into business recommendations
+- Git and GitHub project management
 
 ---
 
-## Final Deliverable
+## Final Project Status
 
-A complete Smart E-commerce Intelligence System demonstrating practical data analysis skills, customer intelligence, business insights, and data visualization using a real-world retail dataset.
+**Development milestone: Day 27 / 27 — Completed**
 
-**Project Duration:** 27 Days
-
-**Learning Commitment:** Progressive daily implementation
-
-**Project Status:** In Progress 🚀
+The project brings together foundational programming, retail data analysis, customer intelligence, visualization, and an interactive dashboard in one structured application.
 
 ---
 
-*Building practical data science skills through consistent learning, implementation, experimentation, and documentation.*
+*Building practical data science skills through consistent learning, implementation, experimentation, and business-focused problem-solving.*
