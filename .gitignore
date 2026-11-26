@@ -36,3 +36,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Allow project visualization images
+!reports/figures/
+reports/figures/*
+!reports/figures/.gitkeep
+!reports/figures/*.png
